@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satellite-link-budget"
+version = "0.1.0"
+description = "Satellite downlink budget, pass geometry and terrain line of sight in Python"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Rehobot Bekele Buruso" }]
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+dev = ["matplotlib", "pytest"]
+
+[tool.setuptools]
+packages = ["linkbudget"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
